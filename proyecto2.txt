@@ -1,1 +1,1 @@
-Este es el contenido inicial del archivo proyecto2.txt
+Este es el contenido modificado del archivo proyecto2.txt
